@@ -1,12 +1,14 @@
 package com.aryan.employee.exception;
 
 import java.time.LocalDateTime;
+import java.util.Map;
 
 public class ErrorResponse {
 
     private LocalDateTime timestamp;
     private int status;
     private String message;
+    private Map<String, String> errors;
 
     public ErrorResponse() {
     }
@@ -15,6 +17,14 @@ public class ErrorResponse {
         this.timestamp = timestamp;
         this.status = status;
         this.message = message;
+    }
+
+    public ErrorResponse(LocalDateTime timestamp, int status,
+                         String message, Map<String, String> errors) {
+        this.timestamp = timestamp;
+        this.status = status;
+        this.message = message;
+        this.errors = errors;
     }
 
     public LocalDateTime getTimestamp() {
@@ -39,5 +49,13 @@ public class ErrorResponse {
 
     public void setMessage(String message) {
         this.message = message;
+    }
+
+    public Map<String, String> getErrors() {
+        return errors;
+    }
+
+    public void setErrors(Map<String, String> errors) {
+        this.errors = errors;
     }
 }
