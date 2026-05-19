@@ -85,3 +85,68 @@
 0:42:09 Memory Pressure: None
 0:44:09 Memory Pressure: Moderate
 0:44:14 Memory Pressure: None
+0:50:41 Tab4 StartNav31 #typed
+0:50:41 Tab4 FinishNav31
+0:50:41 Tab4 PageLoad
+0:51:06 Tab5 StartNav32 #typed
+0:51:06 Tab5 FinishNav32
+0:51:06 Tab5 PageLoad
+0:51:14 Tab5 StartNav33 #typed
+0:51:14 Tab5 FinishNav33
+0:51:14 Tab5 PageLoad
+0:51:21 Tab4 StartNav34 #typed
+0:51:21 Tab4 FinishNav34
+0:51:21 Tab4 PageLoad
+0:51:26 Tab5 StartNav35 #typed
+0:51:26 Tab5 FinishNav35
+0:51:26 Tab5 PageLoad
+0:55:33 Microsoft.NewBrowser_Popup
+0:55:33 Microsoft.BrowserList.AddBrowser
+0:55:33 Browser6 Insert active Tab6 at 0
+0:55:33 Tab6 StartNav36 #auto_toplevel
+0:55:33 Tab6 StartNav37 #typed
+0:55:33 Tab6 FinishNav37 ERR_ABORTED
+0:55:33 Tab6 StartNav38 #typed
+0:55:33 Tab6 FinishNav36
+0:55:33 Tab6 PageLoad
+0:55:33 Tab6 FinishNav38
+0:55:33 Tab6 PageLoad
+0:55:33 Tab6 StartNav39 #typed
+0:55:33 Tab6 FinishNav39
+0:55:33 Tab6 PageLoad
+0:55:44 Tab6 StartNav40 #typed
+0:55:44 Tab6 FinishNav40
+0:55:44 Tab6 PageLoad
+0:55:45 Tab6 StartNav41 #typed
+0:55:45 Tab6 FinishNav41
+0:55:45 Tab6 PageLoad
+0:55:46 Tab6 StartNav42 #typed
+0:55:46 Tab6 FinishNav42
+0:55:46 Tab6 PageLoad
+0:55:47 Tab6 StartNav43 #typed
+0:55:47 Tab6 FinishNav43
+0:55:47 Tab6 PageLoad
+0:55:59 Tab6 StartNav44 #typed
+0:55:59 Tab6 FinishNav44
+0:55:59 Tab6 PageLoad
+0:56:00 Tab6 StartNav45 #typed
+0:56:00 Tab6 FinishNav45
+0:56:00 Tab6 PageLoad
+0:56:01 Tab6 StartNav46 #typed
+0:56:01 Tab6 FinishNav46
+0:56:01 Tab6 PageLoad
+0:56:02 Tab6 StartNav47 #typed
+0:56:02 Tab6 FinishNav47
+0:56:02 Tab6 PageLoad
+0:56:04 Tab6 StartNav48 #typed
+0:56:04 Tab6 FinishNav48
+0:56:04 Tab6 PageLoad
+0:56:08 Tab6 StartNav49 #typed
+0:56:08 Tab6 FinishNav49
+0:56:08 Tab6 PageLoad
+0:56:09 Tab6 StartNav50 #typed
+0:56:09 Tab6 FinishNav50
+0:56:09 Tab6 PageLoad
+0:56:12 Tab6 StartNav51 #typed
+0:56:12 Tab6 FinishNav51
+0:56:12 Tab6 PageLoad

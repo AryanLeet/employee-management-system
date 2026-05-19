@@ -1,0 +1,5 @@
+package com.aryan.employee.service.impl;
+
+public class EmployeeServiceImpl {
+
+}
