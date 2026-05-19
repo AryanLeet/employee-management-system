@@ -45,6 +45,23 @@ public class EmployeeServiceImpl implements EmployeeService {
 
         List<Employee> employees = employeeRepository.findAll();
 
+       /* List<EmployeeResponseDTO> responseList = new ArrayList<>();
+
+        for (Employee employee : employees) {
+            EmployeeResponseDTO dto = new EmployeeResponseDTO(
+                    employee.getId(),
+                    employee.getFirstName(),
+                    employee.getLastName(),
+                    employee.getEmail(),
+                    employee.getDepartment(),
+                    employee.getSalary()
+            );
+
+            responseList.add(dto);
+        }
+
+        return responseList;
+    }*/
         return employees.stream()
                 .map(employee -> new EmployeeResponseDTO(
                         employee.getId(),
@@ -59,7 +76,18 @@ public class EmployeeServiceImpl implements EmployeeService {
 
     @Override
     public EmployeeResponseDTO getEmployeeById(Long id) {
-        return null;
+
+        Employee employee = employeeRepository.findById(id)
+                .orElseThrow(() -> new RuntimeException("Employee not found"));
+
+        return new EmployeeResponseDTO(
+                employee.getId(),
+                employee.getFirstName(),
+                employee.getLastName(),
+                employee.getEmail(),
+                employee.getDepartment(),
+                employee.getSalary()
+        );
     }
 
     @Override
