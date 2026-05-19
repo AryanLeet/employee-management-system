@@ -1,0 +1,5 @@
+package com.aryan.employee.repository;
+
+public class EmployeeRepository {
+
+}
