@@ -36,7 +36,7 @@ public class EmployeeController {
 
     @GetMapping("/{id}")
     public ResponseEntity<EmployeeResponseDTO> getEmployeeById(
-            @PathVariable Long id) {
+            @PathVariable("id") Long id) {
 
         EmployeeResponseDTO employee = employeeService.getEmployeeById(id);
 
@@ -45,7 +45,7 @@ public class EmployeeController {
 
     @PutMapping("/{id}")
     public ResponseEntity<EmployeeResponseDTO> updateEmployee(
-            @PathVariable Long id,
+            @PathVariable("id") Long id,
             @RequestBody EmployeeRequestDTO requestDTO) {
 
         EmployeeResponseDTO updatedEmployee =
@@ -56,7 +56,7 @@ public class EmployeeController {
 
     @DeleteMapping("/{id}")
     public ResponseEntity<String> deleteEmployee(
-            @PathVariable Long id) {
+            @PathVariable("id") Long id) {
 
         employeeService.deleteEmployee(id);
 
