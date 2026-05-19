@@ -121,3 +121,18 @@
 1:23:06 Tab7 StartNav104 #typed
 1:23:06 Tab7 FinishNav104
 1:23:06 Tab7 PageLoad
+1:32:58 Microsoft.NewBrowser_Popup
+1:32:58 Microsoft.BrowserList.AddBrowser
+1:32:58 Browser8 Insert active Tab8 at 0
+1:32:58 Tab8 StartNav105 #auto_toplevel
+1:32:58 Tab8 StartNav106 #typed
+1:32:58 Tab8 FinishNav105
+1:32:58 Tab8 PageLoad
+1:32:58 Tab8 FinishNav106
+1:32:58 Tab8 PageLoad
+1:32:59 Tab8 StartNav107 #typed
+1:32:59 Tab8 FinishNav107
+1:32:59 Tab8 PageLoad
+1:33:00 Tab8 StartNav108 #typed
+1:33:00 Tab8 FinishNav108
+1:33:00 Tab8 PageLoad
