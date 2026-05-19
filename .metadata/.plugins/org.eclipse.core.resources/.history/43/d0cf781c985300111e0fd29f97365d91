@@ -1,0 +1,5 @@
+package com.aryan.employee.dto;
+
+public class Dto {
+
+}
