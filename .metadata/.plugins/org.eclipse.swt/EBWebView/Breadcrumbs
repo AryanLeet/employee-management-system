@@ -43,3 +43,45 @@
 0:32:56 Tab2 StartNav19 #typed
 0:32:56 Tab2 FinishNav19
 0:32:56 Tab2 PageLoad
+0:40:51 Microsoft.NewBrowser_Popup
+0:40:51 Microsoft.BrowserList.AddBrowser
+0:40:51 Browser5 Insert active Tab5 at 0
+0:40:51 Tab5 StartNav20 #auto_toplevel
+0:40:51 Tab5 StartNav21 #typed
+0:40:52 Tab5 FinishNav20
+0:40:52 Tab5 PageLoad
+0:40:52 Tab5 FinishNav21
+0:40:52 Tab5 PageLoad
+0:40:52 Tab5 StartNav22 #typed
+0:40:52 Tab5 FinishNav22
+0:40:52 Tab5 PageLoad
+0:40:59 Tab5 StartNav23 #typed
+0:40:59 Tab5 FinishNav23
+0:40:59 Tab5 PageLoad
+0:41:01 Tab5 StartNav24 #typed
+0:41:01 Tab5 FinishNav24
+0:41:01 Tab5 PageLoad
+0:41:14 Tab5 StartNav25 #typed
+0:41:14 Tab5 FinishNav25
+0:41:14 Tab5 PageLoad
+0:41:18 Tab5 StartNav26 #typed
+0:41:18 Tab5 FinishNav26
+0:41:18 Tab5 PageLoad
+0:41:28 Tab5 StartNav27 #typed
+0:41:28 Tab5 FinishNav27
+0:41:28 Tab5 PageLoad
+0:41:30 Tab5 StartNav28 #typed
+0:41:30 Tab5 FinishNav28
+0:41:30 Tab5 PageLoad
+0:41:32 Tab5 StartNav29 #typed
+0:41:32 Tab5 FinishNav29
+0:41:32 Tab5 PageLoad
+0:41:33 Tab5 StartNav30 #typed
+0:41:33 Tab5 FinishNav30
+0:41:33 Tab5 PageLoad
+0:41:39 Memory Pressure: Moderate
+0:41:49 Memory Pressure: Moderate
+0:41:59 Memory Pressure: Moderate
+0:42:09 Memory Pressure: None
+0:44:09 Memory Pressure: Moderate
+0:44:14 Memory Pressure: None
