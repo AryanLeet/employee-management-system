@@ -92,7 +92,26 @@ public class EmployeeServiceImpl implements EmployeeService {
 
     @Override
     public EmployeeResponseDTO updateEmployee(Long id, EmployeeRequestDTO requestDTO) {
-        return null;
+
+        Employee employee = employeeRepository.findById(id)
+                .orElseThrow(() -> new RuntimeException("Employee not found"));
+
+        employee.setFirstName(requestDTO.getFirstName());
+        employee.setLastName(requestDTO.getLastName());
+        employee.setEmail(requestDTO.getEmail());
+        employee.setDepartment(requestDTO.getDepartment());
+        employee.setSalary(requestDTO.getSalary());
+
+        Employee updatedEmployee = employeeRepository.save(employee);
+
+        return new EmployeeResponseDTO(
+                updatedEmployee.getId(),
+                updatedEmployee.getFirstName(),
+                updatedEmployee.getLastName(),
+                updatedEmployee.getEmail(),
+                updatedEmployee.getDepartment(),
+                updatedEmployee.getSalary()
+        );
     }
 
     @Override
