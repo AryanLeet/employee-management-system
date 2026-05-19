@@ -5,7 +5,7 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-
+import jakarta.validation.Valid;
 import com.aryan.employee.dto.EmployeeRequestDTO;
 import com.aryan.employee.dto.EmployeeResponseDTO;
 import com.aryan.employee.service.EmployeeService;
@@ -19,7 +19,7 @@ public class EmployeeController {
 
     @PostMapping
     public ResponseEntity<EmployeeResponseDTO> createEmployee(
-            @RequestBody EmployeeRequestDTO requestDTO) {
+            @Valid @RequestBody EmployeeRequestDTO requestDTO) {
 
         EmployeeResponseDTO response = employeeService.createEmployee(requestDTO);
 
@@ -46,7 +46,7 @@ public class EmployeeController {
     @PutMapping("/{id}")
     public ResponseEntity<EmployeeResponseDTO> updateEmployee(
             @PathVariable("id") Long id,
-            @RequestBody EmployeeRequestDTO requestDTO) {
+            @Valid @RequestBody EmployeeRequestDTO requestDTO){
 
         EmployeeResponseDTO updatedEmployee =
                 employeeService.updateEmployee(id, requestDTO);
