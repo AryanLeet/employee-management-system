@@ -1,152 +1,88 @@
-0:07:38 Tab4 StartNav15 #typed
-0:07:38 Tab4 FinishNav15
-0:07:38 Tab4 PageLoad
-0:07:39 Tab4 StartNav16 #typed
-0:07:39 Tab4 FinishNav16
-0:07:39 Tab4 PageLoad
-0:07:47 Tab4 StartNav17 #typed
-0:07:47 Tab4 FinishNav17
-0:07:47 Tab4 PageLoad
-0:08:45 Memory Pressure: Moderate
-0:08:50 Memory Pressure: None
-0:09:15 Memory Pressure: Moderate
-0:09:20 Memory Pressure: None
-0:09:30 Memory Pressure: Moderate
-0:09:40 Memory Pressure: Moderate
-0:09:50 Memory Pressure: Moderate
-0:10:00 Memory Pressure: Moderate
-0:10:11 Memory Pressure: Moderate
-0:10:21 Memory Pressure: Moderate
-0:10:31 Memory Pressure: Moderate
-0:10:36 Memory Pressure: None
-0:11:46 Memory Pressure: Moderate
-0:11:56 Memory Pressure: Moderate
-0:12:06 Memory Pressure: Moderate
-0:12:16 Memory Pressure: Moderate
-0:12:21 Memory Pressure: None
-0:12:31 Memory Pressure: Moderate
-0:12:36 Memory Pressure: None
-0:12:41 Memory Pressure: Moderate
-0:12:51 Memory Pressure: Moderate
-0:13:01 Memory Pressure: Moderate
-0:13:11 Memory Pressure: Moderate
-0:13:21 Memory Pressure: Moderate
-0:13:31 Memory Pressure: None
-0:13:36 Memory Pressure: Moderate
-0:13:46 Memory Pressure: Moderate
-0:13:56 Memory Pressure: None
-0:14:11 Memory Pressure: Moderate
-0:14:16 Memory Pressure: None
-0:32:50 Tab2 StartNav18 #typed
-0:32:50 Tab2 FinishNav18
-0:32:50 Tab2 PageLoad
-0:32:56 Tab2 StartNav19 #typed
-0:32:56 Tab2 FinishNav19
-0:32:56 Tab2 PageLoad
-0:40:51 Microsoft.NewBrowser_Popup
-0:40:51 Microsoft.BrowserList.AddBrowser
-0:40:51 Browser5 Insert active Tab5 at 0
-0:40:51 Tab5 StartNav20 #auto_toplevel
-0:40:51 Tab5 StartNav21 #typed
-0:40:52 Tab5 FinishNav20
-0:40:52 Tab5 PageLoad
-0:40:52 Tab5 FinishNav21
-0:40:52 Tab5 PageLoad
-0:40:52 Tab5 StartNav22 #typed
-0:40:52 Tab5 FinishNav22
-0:40:52 Tab5 PageLoad
-0:40:59 Tab5 StartNav23 #typed
-0:40:59 Tab5 FinishNav23
-0:40:59 Tab5 PageLoad
-0:41:01 Tab5 StartNav24 #typed
-0:41:01 Tab5 FinishNav24
-0:41:01 Tab5 PageLoad
-0:41:14 Tab5 StartNav25 #typed
-0:41:14 Tab5 FinishNav25
-0:41:14 Tab5 PageLoad
-0:41:18 Tab5 StartNav26 #typed
-0:41:18 Tab5 FinishNav26
-0:41:18 Tab5 PageLoad
-0:41:28 Tab5 StartNav27 #typed
-0:41:28 Tab5 FinishNav27
-0:41:28 Tab5 PageLoad
-0:41:30 Tab5 StartNav28 #typed
-0:41:30 Tab5 FinishNav28
-0:41:30 Tab5 PageLoad
-0:41:32 Tab5 StartNav29 #typed
-0:41:32 Tab5 FinishNav29
-0:41:32 Tab5 PageLoad
-0:41:33 Tab5 StartNav30 #typed
-0:41:33 Tab5 FinishNav30
-0:41:33 Tab5 PageLoad
-0:41:39 Memory Pressure: Moderate
-0:41:49 Memory Pressure: Moderate
-0:41:59 Memory Pressure: Moderate
-0:42:09 Memory Pressure: None
-0:44:09 Memory Pressure: Moderate
-0:44:14 Memory Pressure: None
-0:50:41 Tab4 StartNav31 #typed
-0:50:41 Tab4 FinishNav31
-0:50:41 Tab4 PageLoad
-0:51:06 Tab5 StartNav32 #typed
-0:51:06 Tab5 FinishNav32
-0:51:06 Tab5 PageLoad
-0:51:14 Tab5 StartNav33 #typed
-0:51:14 Tab5 FinishNav33
-0:51:14 Tab5 PageLoad
-0:51:21 Tab4 StartNav34 #typed
-0:51:21 Tab4 FinishNav34
-0:51:21 Tab4 PageLoad
-0:51:26 Tab5 StartNav35 #typed
-0:51:26 Tab5 FinishNav35
-0:51:26 Tab5 PageLoad
-0:55:33 Microsoft.NewBrowser_Popup
-0:55:33 Microsoft.BrowserList.AddBrowser
-0:55:33 Browser6 Insert active Tab6 at 0
-0:55:33 Tab6 StartNav36 #auto_toplevel
-0:55:33 Tab6 StartNav37 #typed
-0:55:33 Tab6 FinishNav37 ERR_ABORTED
-0:55:33 Tab6 StartNav38 #typed
-0:55:33 Tab6 FinishNav36
-0:55:33 Tab6 PageLoad
-0:55:33 Tab6 FinishNav38
-0:55:33 Tab6 PageLoad
-0:55:33 Tab6 StartNav39 #typed
-0:55:33 Tab6 FinishNav39
-0:55:33 Tab6 PageLoad
-0:55:44 Tab6 StartNav40 #typed
-0:55:44 Tab6 FinishNav40
-0:55:44 Tab6 PageLoad
-0:55:45 Tab6 StartNav41 #typed
-0:55:45 Tab6 FinishNav41
-0:55:45 Tab6 PageLoad
-0:55:46 Tab6 StartNav42 #typed
-0:55:46 Tab6 FinishNav42
-0:55:46 Tab6 PageLoad
-0:55:47 Tab6 StartNav43 #typed
-0:55:47 Tab6 FinishNav43
-0:55:47 Tab6 PageLoad
-0:55:59 Tab6 StartNav44 #typed
-0:55:59 Tab6 FinishNav44
-0:55:59 Tab6 PageLoad
-0:56:00 Tab6 StartNav45 #typed
-0:56:00 Tab6 FinishNav45
-0:56:00 Tab6 PageLoad
-0:56:01 Tab6 StartNav46 #typed
-0:56:01 Tab6 FinishNav46
-0:56:01 Tab6 PageLoad
-0:56:02 Tab6 StartNav47 #typed
-0:56:02 Tab6 FinishNav47
-0:56:02 Tab6 PageLoad
-0:56:04 Tab6 StartNav48 #typed
-0:56:04 Tab6 FinishNav48
-0:56:04 Tab6 PageLoad
-0:56:08 Tab6 StartNav49 #typed
-0:56:08 Tab6 FinishNav49
-0:56:08 Tab6 PageLoad
-0:56:09 Tab6 StartNav50 #typed
-0:56:09 Tab6 FinishNav50
-0:56:09 Tab6 PageLoad
-0:56:12 Tab6 StartNav51 #typed
-0:56:12 Tab6 FinishNav51
-0:56:12 Tab6 PageLoad
+1:08:31 Tab7 StartNav64 #typed
+1:08:31 Tab7 FinishNav64
+1:08:31 Tab7 PageLoad
+1:08:32 Tab7 StartNav65 #typed
+1:08:32 Tab7 FinishNav65
+1:08:32 Tab7 PageLoad
+1:08:34 Tab7 StartNav66 #typed
+1:08:34 Tab7 FinishNav66
+1:08:34 Tab7 PageLoad
+1:08:35 Tab7 StartNav67 #typed
+1:08:35 Tab7 FinishNav67
+1:08:35 Tab7 PageLoad
+1:08:36 Tab7 StartNav68 #typed
+1:08:36 Tab7 FinishNav68
+1:08:36 Tab7 PageLoad
+1:08:39 Tab7 StartNav69 #typed
+1:08:39 Tab7 FinishNav69
+1:08:39 Tab7 PageLoad
+1:08:40 Tab7 StartNav70 #typed
+1:08:40 Tab7 FinishNav70
+1:08:40 Tab7 PageLoad
+1:08:50 Tab7 StartNav71 #typed
+1:08:50 Tab7 FinishNav71
+1:08:50 Tab7 PageLoad
+1:08:52 Tab7 StartNav72 #typed
+1:08:52 Tab7 FinishNav72
+1:08:52 Tab7 PageLoad
+1:09:07 Tab7 StartNav73 #typed
+1:09:07 Tab7 FinishNav73
+1:09:07 Tab7 PageLoad
+1:09:09 Tab7 StartNav74 #typed
+1:09:09 Tab7 FinishNav74
+1:09:09 Tab7 PageLoad
+1:09:10 Tab7 StartNav75 #typed
+1:09:10 Tab7 FinishNav75
+1:09:10 Tab7 PageLoad
+1:09:11 Tab7 StartNav76 #typed
+1:09:11 Tab7 FinishNav76
+1:09:11 Tab7 PageLoad
+1:09:11 Tab7 StartNav77 #typed
+1:09:11 Tab7 FinishNav77
+1:09:11 Tab7 PageLoad
+1:09:12 Tab7 StartNav78 #typed
+1:09:12 Tab7 FinishNav78
+1:09:12 Tab7 PageLoad
+1:09:13 Tab7 StartNav79 #typed
+1:09:13 Tab7 FinishNav79
+1:09:13 Tab7 PageLoad
+1:09:25 Tab7 StartNav80 #typed
+1:09:25 Tab7 FinishNav80
+1:09:25 Tab7 PageLoad
+1:09:26 Tab7 StartNav81 #typed
+1:09:26 Tab7 FinishNav81
+1:09:26 Tab7 PageLoad
+1:09:26 Tab7 StartNav82 #typed
+1:09:26 Tab7 FinishNav82
+1:09:26 Tab7 PageLoad
+1:12:05 Tab7 StartNav83 #typed
+1:12:05 Tab7 FinishNav83
+1:12:05 Tab7 PageLoad
+1:12:23 Tab7 StartNav84 #typed
+1:12:23 Tab7 FinishNav84
+1:12:23 Tab7 PageLoad
+1:12:30 Tab7 StartNav85 #typed
+1:12:30 Tab7 FinishNav85
+1:12:30 Tab7 PageLoad
+1:12:33 Tab7 StartNav86 #typed
+1:12:33 Tab7 FinishNav86
+1:12:33 Tab7 PageLoad
+1:12:38 Tab7 StartNav87 #typed
+1:12:38 Tab7 FinishNav87
+1:12:38 Tab7 PageLoad
+1:12:39 Tab7 StartNav88 #typed
+1:12:39 Tab7 FinishNav88
+1:12:39 Tab7 PageLoad
+1:12:47 Tab7 StartNav89 #typed
+1:12:47 Tab7 FinishNav89
+1:12:47 Tab7 PageLoad
+1:12:50 Tab7 StartNav90 #typed
+1:12:50 Tab7 FinishNav90
+1:12:50 Tab7 PageLoad
+1:12:51 Tab7 StartNav91 #typed
+1:12:51 Tab7 FinishNav91
+1:12:51 Tab7 PageLoad
+1:14:02 Tab7 StartNav92 #typed
+1:14:02 Tab7 FinishNav92
+1:14:02 Tab7 PageLoad
+1:14:14 Tab7 StartNav93 #typed

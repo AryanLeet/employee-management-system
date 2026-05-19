@@ -42,7 +42,19 @@ public class EmployeeServiceImpl implements EmployeeService {
 
     @Override
     public List<EmployeeResponseDTO> getAllEmployees() {
-        return null;
+
+        List<Employee> employees = employeeRepository.findAll();
+
+        return employees.stream()
+                .map(employee -> new EmployeeResponseDTO(
+                        employee.getId(),
+                        employee.getFirstName(),
+                        employee.getLastName(),
+                        employee.getEmail(),
+                        employee.getDepartment(),
+                        employee.getSalary()
+                ))
+                .toList();
     }
 
     @Override
