@@ -1,186 +1,3 @@
-1:43:09 Tab8 PageLoad
-1:43:10 Memory Pressure: Moderate
-1:43:10 Tab8 StartNav119 #typed
-1:43:10 Tab8 FinishNav119
-1:43:10 Tab8 PageLoad
-1:43:11 Tab8 StartNav120 #typed
-1:43:11 Tab8 FinishNav120
-1:43:11 Tab8 PageLoad
-1:43:12 Tab8 StartNav121 #typed
-1:43:12 Tab8 FinishNav121
-1:43:12 Tab8 PageLoad
-1:43:20 Memory Pressure: Moderate
-1:43:30 Memory Pressure: Moderate
-1:43:40 Memory Pressure: Moderate
-1:43:45 Tab8 StartNav122 #typed
-1:43:45 Tab8 FinishNav122
-1:43:45 Tab8 PageLoad
-1:43:46 Tab8 StartNav123 #typed
-1:43:46 Tab8 FinishNav123
-1:43:46 Tab8 PageLoad
-1:43:48 Tab8 StartNav124 #typed
-1:43:48 Tab8 FinishNav124
-1:43:48 Tab8 PageLoad
-1:43:50 Tab8 StartNav125 #typed
-1:43:50 Tab8 FinishNav125
-1:43:50 Tab8 PageLoad
-1:43:50 Tab8 StartNav126 #typed
-1:43:50 Tab8 FinishNav126
-1:43:50 Tab8 PageLoad
-1:43:50 Memory Pressure: Moderate
-1:43:58 Tab8 StartNav127 #typed
-1:43:58 Tab8 FinishNav127
-1:43:58 Tab8 PageLoad
-1:44:00 Memory Pressure: Moderate
-1:44:05 Memory Pressure: None
-1:44:10 Memory Pressure: Moderate
-1:44:15 Memory Pressure: None
-1:44:50 Memory Pressure: Moderate
-1:44:55 Memory Pressure: None
-1:45:46 Tab8 StartNav128 #typed
-1:45:46 Tab8 FinishNav128
-1:45:46 Tab8 PageLoad
-1:45:57 Tab8 StartNav129 #typed
-1:45:57 Tab8 FinishNav129
-1:45:57 Tab8 PageLoad
-1:46:11 Memory Pressure: Moderate
-1:46:16 Memory Pressure: None
-1:46:46 Memory Pressure: Moderate
-1:46:47 Tab8 StartNav130 #typed
-1:46:47 Tab8 FinishNav130
-1:46:47 Tab8 PageLoad
-1:46:51 Memory Pressure: None
-1:47:01 Memory Pressure: Moderate
-1:47:11 Memory Pressure: Moderate
-1:47:21 Memory Pressure: Moderate
-1:47:31 Memory Pressure: Moderate
-1:47:41 Memory Pressure: Moderate
-1:47:51 Memory Pressure: Moderate
-1:47:56 Memory Pressure: None
-1:48:41 Memory Pressure: Moderate
-1:48:51 Memory Pressure: Moderate
-1:49:01 Memory Pressure: Moderate
-1:49:06 Memory Pressure: None
-1:49:26 Memory Pressure: Moderate
-1:49:36 Memory Pressure: None
-1:49:41 Memory Pressure: Moderate
-1:49:51 Memory Pressure: None
-1:49:56 Memory Pressure: Moderate
-1:50:06 Memory Pressure: Moderate
-1:50:16 Memory Pressure: Moderate
-1:50:26 Memory Pressure: None
-1:51:46 Memory Pressure: Moderate
-1:51:51 Memory Pressure: None
-1:52:11 Memory Pressure: Moderate
-1:52:16 Memory Pressure: None
-1:52:34 Tab5 StartNav131 #typed
-1:52:34 Tab5 FinishNav131
-1:52:34 Tab5 PageLoad
-1:52:35 Tab5 StartNav132 #typed
-1:52:35 Tab5 FinishNav132
-1:52:35 Tab5 PageLoad
-1:52:43 Tab7 StartNav133 #typed
-1:52:43 Tab7 FinishNav133
-1:52:43 Tab7 PageLoad
-1:53:01 Tab5 StartNav134 #typed
-1:53:01 Tab5 FinishNav134
-1:53:01 Tab5 PageLoad
-1:53:06 Tab5 StartNav135 #typed
-1:53:06 Tab5 FinishNav135
-1:53:06 Tab5 PageLoad
-1:53:08 Tab5 StartNav136 #typed
-1:53:08 Tab5 FinishNav136
-1:53:08 Tab5 PageLoad
-1:53:11 Memory Pressure: Moderate
-1:53:21 Memory Pressure: Moderate
-1:53:31 Memory Pressure: Moderate
-1:53:41 Memory Pressure: Moderate
-1:53:51 Memory Pressure: Moderate
-1:54:01 Memory Pressure: Moderate
-1:54:06 Memory Pressure: None
-1:54:08 Tab8 StartNav137 #typed
-1:54:08 Tab8 FinishNav137
-1:54:08 Tab8 PageLoad
-1:54:11 Memory Pressure: Moderate
-1:54:16 Memory Pressure: None
-1:54:20 Tab8 StartNav138 #typed
-1:54:20 Tab8 FinishNav138
-1:54:20 Tab8 PageLoad
-1:54:24 Tab8 StartNav139 #typed
-1:54:24 Tab8 FinishNav139
-1:54:24 Tab8 PageLoad
-1:54:27 Tab8 StartNav140 #typed
-1:54:27 Tab8 FinishNav140
-1:54:27 Tab8 PageLoad
-1:54:33 Tab8 StartNav141 #typed
-1:54:33 Tab8 FinishNav141
-1:54:33 Tab8 PageLoad
-1:54:35 Tab8 StartNav142 #typed
-1:54:35 Tab8 FinishNav142
-1:54:35 Tab8 PageLoad
-1:54:41 Tab8 StartNav143 #typed
-1:54:41 Tab8 FinishNav143
-1:54:41 Tab8 PageLoad
-1:54:42 Tab8 StartNav144 #typed
-1:54:42 Tab8 FinishNav144
-1:54:42 Tab8 PageLoad
-1:54:42 Tab8 StartNav145 #typed
-1:54:42 Tab8 FinishNav145
-1:54:42 Tab8 StartNav146 #typed
-1:54:42 Tab8 PageLoad
-1:54:42 Tab8 FinishNav146
-1:54:42 Tab8 PageLoad
-1:54:46 Tab7 StartNav147 #typed
-1:54:46 Tab7 FinishNav147
-1:54:46 Tab7 PageLoad
-1:55:17 Tab8 StartNav148 #typed
-1:55:17 Tab8 FinishNav148
-1:55:17 Tab8 PageLoad
-1:55:19 Tab8 StartNav149 #typed
-1:55:19 Tab8 FinishNav149
-1:55:19 Tab8 PageLoad
-1:55:34 Tab8 StartNav150 #typed
-1:55:34 Tab8 FinishNav150
-1:55:34 Tab8 PageLoad
-1:55:35 Tab8 StartNav151 #typed
-1:55:35 Tab8 FinishNav151
-1:55:35 Tab8 PageLoad
-1:55:41 Tab8 StartNav152 #typed
-1:55:41 Tab8 FinishNav152
-1:55:41 Tab8 PageLoad
-1:55:50 Tab8 StartNav153 #typed
-1:55:50 Tab8 FinishNav153
-1:55:50 Tab8 PageLoad
-1:55:51 Tab8 StartNav154 #typed
-1:55:51 Tab8 FinishNav154
-1:55:51 Tab8 PageLoad
-1:56:02 Memory Pressure: Moderate
-1:56:12 Memory Pressure: Moderate
-1:56:22 Memory Pressure: Moderate
-1:56:32 Memory Pressure: Moderate
-1:56:42 Memory Pressure: Moderate
-1:56:52 Memory Pressure: Moderate
-1:57:02 Memory Pressure: Moderate
-1:57:12 Memory Pressure: Moderate
-1:57:22 Memory Pressure: Moderate
-1:57:26 Tab5 StartNav155 #typed
-1:57:26 Tab5 FinishNav155
-1:57:26 Tab5 PageLoad
-1:57:31 Tab5 StartNav156 #typed
-1:57:31 Tab5 FinishNav156
-1:57:31 Tab5 PageLoad
-1:57:32 Memory Pressure: Moderate
-1:57:34 Tab7 StartNav157 #typed
-1:57:34 Tab7 FinishNav157
-1:57:34 Tab7 PageLoad
-1:57:38 Tab7 StartNav158 #typed
-1:57:38 Tab7 FinishNav158
-1:57:38 Tab7 PageLoad
-1:57:42 Memory Pressure: Moderate
-1:57:47 Tab5 StartNav159 #typed
-1:57:47 Tab5 FinishNav159
-1:57:47 Tab5 PageLoad
-1:57:50 Tab7 StartNav160 #typed
 1:57:50 Tab7 FinishNav160
 1:57:50 Tab7 PageLoad
 1:57:52 Memory Pressure: Moderate
@@ -203,3 +20,112 @@
 1:58:47 Memory Pressure: Moderate
 1:58:57 Memory Pressure: Moderate
 1:59:07 Memory Pressure: None
+1:59:12 Memory Pressure: Moderate
+1:59:22 Memory Pressure: Moderate
+1:59:32 Memory Pressure: None
+1:59:37 Memory Pressure: Moderate
+1:59:47 Memory Pressure: Moderate
+1:59:52 Memory Pressure: None
+2:00:02 Memory Pressure: Moderate
+2:00:12 Memory Pressure: Moderate
+2:00:22 Memory Pressure: Moderate
+2:00:32 Memory Pressure: Moderate
+2:00:42 Memory Pressure: Moderate
+2:00:52 Memory Pressure: Moderate
+2:01:02 Memory Pressure: Moderate
+2:01:12 Memory Pressure: Moderate
+2:01:22 Memory Pressure: Moderate
+2:01:32 Memory Pressure: Moderate
+2:01:42 Memory Pressure: Moderate
+2:01:47 Memory Pressure: None
+2:02:57 Memory Pressure: Moderate
+2:03:07 Memory Pressure: Moderate
+2:03:17 Memory Pressure: Moderate
+2:03:27 Memory Pressure: None
+2:03:32 Memory Pressure: Moderate
+2:03:42 Memory Pressure: Moderate
+2:03:47 Memory Pressure: None
+2:03:52 Memory Pressure: Moderate
+2:03:57 Memory Pressure: None
+2:05:47 Memory Pressure: Moderate
+2:05:52 Memory Pressure: None
+2:05:57 Memory Pressure: Moderate
+2:06:02 Memory Pressure: None
+2:06:07 Memory Pressure: Moderate
+2:06:17 Memory Pressure: Moderate
+2:06:27 Memory Pressure: Moderate
+2:06:37 Memory Pressure: Moderate
+2:06:47 Memory Pressure: Moderate
+2:06:58 Memory Pressure: None
+2:07:08 Memory Pressure: Moderate
+2:07:18 Memory Pressure: Moderate
+2:07:27 Tab7 StartNav165 #typed
+2:07:27 Tab7 FinishNav165
+2:07:27 Tab7 PageLoad
+2:07:28 Memory Pressure: Moderate
+2:07:28 Tab7 StartNav166 #typed
+2:07:28 Tab7 FinishNav166
+2:07:28 Tab7 PageLoad
+2:07:34 Tab7 StartNav167 #typed
+2:07:34 Tab7 FinishNav167
+2:07:34 Tab7 PageLoad
+2:07:38 Memory Pressure: Moderate
+2:07:48 Memory Pressure: Moderate
+2:07:58 Memory Pressure: Moderate
+2:07:58 Tab7 StartNav168 #typed
+2:07:58 Tab7 FinishNav168
+2:07:58 Tab7 PageLoad
+2:08:01 Tab7 StartNav169 #typed
+2:08:01 Tab7 FinishNav169
+2:08:01 Tab7 PageLoad
+2:08:03 Tab7 StartNav170 #typed
+2:08:03 Tab7 FinishNav170
+2:08:03 Tab7 PageLoad
+2:08:04 Tab7 StartNav171 #typed
+2:08:04 Tab7 FinishNav171
+2:08:04 Tab7 PageLoad
+2:08:08 Memory Pressure: Moderate
+2:08:13 Memory Pressure: None
+2:08:23 Memory Pressure: Moderate
+2:08:32 Tab7 StartNav172 #typed
+2:08:32 Tab7 FinishNav172
+2:08:32 Tab7 PageLoad
+2:08:33 Memory Pressure: Moderate
+2:08:34 Tab7 StartNav173 #typed
+2:08:34 Tab7 FinishNav173
+2:08:34 Tab7 PageLoad
+2:08:43 Memory Pressure: Moderate
+2:08:53 Memory Pressure: Moderate
+2:09:03 Memory Pressure: Moderate
+2:09:12 Microsoft.NewBrowser_Popup
+2:09:12 Microsoft.BrowserList.AddBrowser
+2:09:12 Browser9 Insert active Tab9 at 0
+2:09:12 Tab9 StartNav174 #auto_toplevel
+2:09:12 Tab9 StartNav175 #typed
+2:09:12 Tab9 FinishNav174
+2:09:12 Tab9 PageLoad
+2:09:12 Tab9 FinishNav175
+2:09:12 Tab9 PageLoad
+2:09:13 Memory Pressure: None
+2:09:14 Tab9 StartNav176 #typed
+2:09:14 Tab9 FinishNav176
+2:09:14 Tab9 PageLoad
+2:09:15 Tab9 StartNav177 #typed
+2:09:15 Tab9 FinishNav177
+2:09:15 Tab9 PageLoad
+2:09:29 Tab9 StartNav178 #typed
+2:09:29 Tab9 FinishNav178
+2:09:29 Tab9 PageLoad
+2:09:31 Tab9 StartNav179 #typed
+2:09:31 Tab9 FinishNav179
+2:09:31 Tab9 PageLoad
+2:09:58 Memory Pressure: Moderate
+2:10:08 Memory Pressure: Moderate
+2:10:18 Memory Pressure: Moderate
+2:10:28 Memory Pressure: Moderate
+2:10:33 Memory Pressure: None
+2:11:23 Memory Pressure: Moderate
+2:11:33 Memory Pressure: Moderate
+2:11:43 Memory Pressure: Moderate
+2:11:48 Memory Pressure: None
+2:12:03 Memory Pressure: Moderate

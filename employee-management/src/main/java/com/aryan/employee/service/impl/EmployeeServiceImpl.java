@@ -4,7 +4,7 @@ import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-
+import com.aryan.employee.exception.ResourceNotFoundException;
 import com.aryan.employee.dto.EmployeeRequestDTO;
 import com.aryan.employee.dto.EmployeeResponseDTO;
 import com.aryan.employee.entity.Employee;
@@ -78,7 +78,7 @@ public class EmployeeServiceImpl implements EmployeeService {
     public EmployeeResponseDTO getEmployeeById(Long id) {
 
         Employee employee = employeeRepository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Employee not found"));
+        		.orElseThrow(() -> new ResourceNotFoundException("Employee not found"));
 
         return new EmployeeResponseDTO(
                 employee.getId(),
