@@ -1,65 +1,178 @@
-171:32:42 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-171:32:42 Microsoft.Shutdown.OnWindowClosing
-171:32:42 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-171:32:42 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-171:32:42 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
-171:32:42 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
-171:32:42 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
-171:32:42 Widget Closed: BrowserWidget
-171:32:42 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-171:32:42 Microsoft.Shutdown.OnWindowClosing
-171:32:42 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
-171:32:42 Microsoft.Browser_Removed
-171:33:10 Memory Pressure: Moderate
-171:33:15 Memory Pressure: None
-171:33:25 Memory Pressure: Moderate
-171:33:35 Memory Pressure: Moderate
-171:33:45 Memory Pressure: None
-171:33:50 Memory Pressure: Moderate
-171:34:00 Memory Pressure: Moderate
-171:34:10 Memory Pressure: None
-171:35:39 Tab6 StartNav271 #typed
-171:35:39 Tab6 FinishNav271
-171:35:39 Tab6 PageLoad
-171:35:40 Memory Pressure: Moderate
-171:35:41 Microsoft.NewBrowser_Popup
-171:35:41 Microsoft.BrowserList.AddBrowser
-171:35:41 Browser11 Insert active Tab11 at 0
-171:35:41 Tab11 StartNav272 #auto_toplevel
-171:35:41 Tab11 StartNav273 #typed
-171:35:42 Tab11 FinishNav273 ERR_ABORTED
-171:35:42 Tab11 StartNav274 #typed
-171:35:42 Tab11 FinishNav272
-171:35:42 Tab11 PageLoad
-171:35:42 Tab11 FinishNav274
-171:35:42 Tab11 PageLoad
-171:35:44 Tab11 StartNav275 #typed
-171:35:44 Tab11 FinishNav275
-171:35:44 Tab11 PageLoad
-171:35:45 Memory Pressure: None
-171:35:48 Tab11 StartNav276 #typed
-171:35:48 Tab11 FinishNav276
-171:35:48 Tab11 PageLoad
-171:35:55 Memory Pressure: Moderate
-171:35:59 Tab8 StartNav277 #typed
-171:35:59 Tab8 FinishNav277
-171:35:59 Tab8 PageLoad
-171:36:00 Memory Pressure: None
-171:36:07 Tab8 StartNav278 #typed
-171:36:07 Tab8 FinishNav278
-171:36:07 Tab8 PageLoad
-171:36:09 Microsoft.NewBrowser_Popup
-171:36:09 Microsoft.BrowserList.AddBrowser
-171:36:09 Browser12 Insert active Tab12 at 0
-171:36:09 Tab12 StartNav279 #auto_toplevel
-171:36:09 Tab12 StartNav280 #typed
-171:36:09 Tab12 FinishNav279
-171:36:09 Tab12 PageLoad
-171:36:09 Tab8 StartNav281 #typed
-171:36:09 Tab12 FinishNav280
-171:36:09 Tab12 PageLoad
-171:36:09 Tab8 FinishNav281
-171:36:09 Tab8 PageLoad
-171:36:09 Tab12 StartNav282 #typed
-171:36:09 Tab12 FinishNav282
-171:36:09 Tab12 PageLoad
+171:40:17 Tab13 FinishNav285
+171:40:17 Tab13 PageLoad
+171:40:17 Tab13 FinishNav286
+171:40:17 Tab13 PageLoad
+171:40:18 Tab13 StartNav287 #typed
+171:40:18 Tab13 FinishNav287
+171:40:18 Tab13 PageLoad
+171:40:19 Tab13 StartNav288 #typed
+171:40:19 Tab13 FinishNav288
+171:40:19 Tab13 PageLoad
+171:40:21 Memory Pressure: Moderate
+171:40:27 Tab13 StartNav289 #typed
+171:40:27 Tab13 FinishNav289
+171:40:27 Tab13 PageLoad
+171:40:28 Tab13 StartNav290 #typed
+171:40:28 Tab13 FinishNav290
+171:40:28 Tab13 PageLoad
+171:40:31 Memory Pressure: None
+171:40:32 Tab13 StartNav291 #typed
+171:40:32 Tab13 FinishNav291
+171:40:32 Tab13 PageLoad
+171:40:33 Tab13 StartNav292 #typed
+171:40:33 Tab13 FinishNav292
+171:40:33 Tab13 PageLoad
+171:40:37 Tab13 StartNav293 #typed
+171:40:37 Tab13 FinishNav293
+171:40:37 Tab13 PageLoad
+171:40:38 Tab13 StartNav294 #typed
+171:40:38 Tab13 FinishNav294
+171:40:38 Tab13 PageLoad
+171:40:40 Tab13 StartNav295 #typed
+171:40:40 Tab13 FinishNav295
+171:40:40 Tab13 PageLoad
+171:40:41 Tab13 StartNav296 #typed
+171:40:41 Tab13 FinishNav296
+171:40:41 Tab13 PageLoad
+171:40:54 Tab13 StartNav297 #typed
+171:40:54 Tab13 FinishNav297
+171:40:54 Tab13 PageLoad
+171:40:58 Tab13 StartNav298 #typed
+171:40:58 Tab13 FinishNav298
+171:40:58 Tab13 PageLoad
+171:41:06 Memory Pressure: Moderate
+171:41:11 Memory Pressure: None
+171:41:16 Memory Pressure: Moderate
+171:41:26 Memory Pressure: Moderate
+171:41:36 Memory Pressure: Moderate
+171:41:41 Memory Pressure: None
+171:43:18 Tab13 StartNav299 #typed
+171:43:18 Tab13 FinishNav299
+171:43:18 Tab13 PageLoad
+171:44:03 Tab11 StartNav300 #typed
+171:44:03 Tab11 FinishNav300
+171:44:03 Tab11 PageLoad
+171:44:08 Tab6 StartNav301 #typed
+171:44:08 Tab6 FinishNav301
+171:44:08 Tab6 PageLoad
+171:45:09 Tab6 StartNav302 #typed
+171:45:09 Tab6 FinishNav302
+171:45:09 Tab6 PageLoad
+171:45:10 Tab6 StartNav303 #typed
+171:45:10 Tab6 FinishNav303
+171:45:10 Tab6 PageLoad
+171:47:02 Tab6 StartNav304 #typed
+171:47:02 Tab6 FinishNav304
+171:47:02 Tab6 PageLoad
+171:47:03 Tab6 StartNav305 #typed
+171:47:03 Tab6 FinishNav305
+171:47:03 Tab6 PageLoad
+171:47:10 Tab11 StartNav306 #typed
+171:47:11 Tab11 FinishNav306
+171:47:11 Tab11 PageLoad
+171:47:11 Tab11 StartNav307 #typed
+171:47:11 Tab11 FinishNav307
+171:47:11 Tab11 PageLoad
+171:47:15 Tab11 StartNav308 #typed
+171:47:15 Tab11 FinishNav308
+171:47:15 Tab11 PageLoad
+171:47:18 Tab11 StartNav309 #typed
+171:47:18 Tab11 FinishNav309
+171:47:18 Tab11 PageLoad
+171:48:39 Tab9 StartNav310 #typed
+171:48:39 Tab9 FinishNav310
+171:48:39 Tab9 PageLoad
+171:48:40 Tab9 StartNav311 #typed
+171:48:40 Tab9 FinishNav311
+171:48:40 Tab9 PageLoad
+171:48:43 Tab9 StartNav312 #typed
+171:48:43 Tab9 FinishNav312
+171:48:43 Tab9 PageLoad
+171:48:59 Microsoft.NewBrowser_Popup
+171:48:59 Microsoft.BrowserList.AddBrowser
+171:48:59 Browser14 Insert active Tab14 at 0
+171:48:59 Tab14 StartNav313 #auto_toplevel
+171:48:59 Tab14 StartNav314 #typed
+171:49:00 Tab14 FinishNav313
+171:49:00 Tab14 PageLoad
+171:49:00 Tab14 FinishNav314
+171:49:00 Tab14 PageLoad
+171:49:02 Tab14 StartNav315 #typed
+171:49:02 Tab14 FinishNav315
+171:49:02 Tab14 PageLoad
+171:49:02 Tab14 StartNav316 #typed
+171:49:02 Tab14 FinishNav316
+171:49:02 Tab14 PageLoad
+171:49:04 Tab14 StartNav317 #typed
+171:49:04 Tab14 FinishNav317
+171:49:04 Tab14 PageLoad
+171:49:18 Tab14 StartNav318 #typed
+171:49:18 Tab14 FinishNav318
+171:49:18 Tab14 PageLoad
+171:49:21 Tab14 StartNav319 #typed
+171:49:21 Tab14 FinishNav319
+171:49:21 Tab14 PageLoad
+171:49:26 Tab9 StartNav320 #typed
+171:49:26 Tab9 FinishNav320
+171:49:26 Tab9 PageLoad
+171:49:27 Tab9 StartNav321 #typed
+171:49:27 Tab9 FinishNav321
+171:49:27 Tab9 PageLoad
+171:49:28 Tab9 StartNav322 #typed
+171:49:28 Tab9 FinishNav322
+171:49:28 Tab9 PageLoad
+171:49:51 Tab11 StartNav323 #typed
+171:49:51 Tab11 FinishNav323
+171:49:51 Tab11 PageLoad
+171:49:51 Tab11 StartNav324 #typed
+171:49:51 Tab11 FinishNav324
+171:49:51 Tab11 PageLoad
+171:49:55 Tab11 StartNav325 #typed
+171:49:55 Tab11 FinishNav325
+171:49:55 Tab11 PageLoad
+171:49:56 Tab11 StartNav326 #typed
+171:49:56 Tab11 FinishNav326
+171:49:56 Tab11 PageLoad
+171:49:57 Tab11 StartNav327 #typed
+171:49:57 Tab11 FinishNav327
+171:49:57 Tab11 PageLoad
+171:50:01 Tab11 StartNav328 #typed
+171:50:01 Tab11 FinishNav328
+171:50:01 Tab11 PageLoad
+171:50:01 Tab11 StartNav329 #typed
+171:50:01 Tab11 FinishNav329
+171:50:01 Tab11 PageLoad
+171:50:04 Tab11 StartNav330 #typed
+171:50:04 Tab11 FinishNav330
+171:50:04 Tab11 PageLoad
+171:50:06 Tab11 StartNav331 #typed
+171:50:06 Tab11 FinishNav331
+171:50:06 Tab11 PageLoad
+171:50:06 Tab11 StartNav332 #typed
+171:50:06 Tab11 FinishNav332
+171:50:06 Tab11 PageLoad
+171:50:09 Tab11 StartNav333 #typed
+171:50:09 Tab11 FinishNav333
+171:50:09 Tab11 PageLoad
+171:50:11 Tab11 StartNav334 #typed
+171:50:11 Tab11 FinishNav334
+171:50:11 Tab11 PageLoad
+171:50:15 Tab11 StartNav335 #typed
+171:50:15 Tab11 FinishNav335
+171:50:15 Tab11 PageLoad
+171:50:17 Tab11 StartNav336 #typed
+171:50:17 Tab11 FinishNav336
+171:50:17 Tab11 PageLoad
+171:50:17 Tab11 StartNav337 #typed
+171:50:17 Tab11 FinishNav337
+171:50:17 Tab11 PageLoad
+171:50:18 Tab11 StartNav338 #typed
+171:50:18 Tab11 FinishNav338
+171:50:18 Tab11 PageLoad
+171:50:20 Tab11 StartNav339 #typed
+171:50:20 Tab11 FinishNav339
+171:50:20 Tab11 PageLoad
+171:51:37 Memory Pressure: Moderate
+171:51:47 Memory Pressure: None
+171:51:57 Memory Pressure: Moderate
+171:52:02 Memory Pressure: None

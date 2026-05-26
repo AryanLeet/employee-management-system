@@ -508,3 +508,17 @@ Caused by: java.io.IOException: The pipe is being closed
 
 !ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2026-05-27 00:52:30.990
 !MESSAGE The given URI http://xmlns.jcp.org/xml/ns/javaee/web-facesconfig_2_1.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2026-05-27 01:39:28.070
+!MESSAGE executing callback sts4.classpath.XuncePJy FAILED
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 4 0 2026-05-27 01:39:28.072
+!MESSAGE No language server has registered to handle command 'sts4.classpath.XuncePJy'
+!STACK 0
+java.lang.UnsupportedOperationException: No language server has registered to handle command 'sts4.classpath.XuncePJy'
+	at org.springframework.tooling.ls.eclipse.commons.LSP4ECommandExecutor.lambda$1(LSP4ECommandExecutor.java:32)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at org.springframework.tooling.ls.eclipse.commons.LSP4ECommandExecutor.executeClientCommand(LSP4ECommandExecutor.java:32)
+	at org.springframework.tooling.jdt.ls.commons.classpath.SendClasspathNotificationsJob.flush(SendClasspathNotificationsJob.java:178)
+	at org.springframework.tooling.jdt.ls.commons.classpath.SendClasspathNotificationsJob.run(SendClasspathNotificationsJob.java:149)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)

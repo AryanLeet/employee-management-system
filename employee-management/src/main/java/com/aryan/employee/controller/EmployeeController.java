@@ -9,6 +9,8 @@ import jakarta.validation.Valid;
 import com.aryan.employee.dto.EmployeeRequestDTO;
 import com.aryan.employee.dto.EmployeeResponseDTO;
 import com.aryan.employee.service.EmployeeService;
+import org.springframework.data.domain.Page;
+import org.springframework.web.bind.annotation.RequestParam;
 
 @RestController
 @RequestMapping("/api/employees")
@@ -25,15 +27,34 @@ public class EmployeeController {
 
         return ResponseEntity.ok(response);
     }
-
+/*
     @GetMapping
     public ResponseEntity<List<EmployeeResponseDTO>> getAllEmployees() {
 
         List<EmployeeResponseDTO> employees = employeeService.getAllEmployees();
 
         return ResponseEntity.ok(employees);
-    }
+    } */
 
+    @GetMapping
+    public ResponseEntity<Page<EmployeeResponseDTO>> getAllEmployees(
+
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "5") int size,
+            @RequestParam(defaultValue = "id") String sortBy,
+            @RequestParam(defaultValue = "asc") String direction
+    ) {
+
+        Page<EmployeeResponseDTO> employees = employeeService.getAllEmployees(
+                page,
+                size,
+                sortBy,
+                direction
+        );
+
+        return ResponseEntity.ok(employees);
+    }
+    
     @GetMapping("/{id}")
     public ResponseEntity<EmployeeResponseDTO> getEmployeeById(
             @PathVariable("id") Long id) {
