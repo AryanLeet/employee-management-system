@@ -1,86 +1,65 @@
-46:25:58 Memory Pressure: Moderate
-46:26:03 Memory Pressure: None
-46:26:28 Memory Pressure: Moderate
-46:26:38 Memory Pressure: Moderate
-46:26:48 Memory Pressure: Moderate
-46:26:58 Memory Pressure: Moderate
-46:27:08 Memory Pressure: Moderate
-46:27:18 Memory Pressure: Moderate
-46:27:28 Memory Pressure: Moderate
-46:27:38 Memory Pressure: Moderate
-46:27:48 Memory Pressure: None
-46:28:43 Memory Pressure: Moderate
-46:28:53 Memory Pressure: None
-46:29:13 Memory Pressure: Moderate
-46:29:23 Memory Pressure: Moderate
-46:29:33 Memory Pressure: Moderate
-46:29:43 Memory Pressure: Moderate
-46:29:53 Memory Pressure: Moderate
-46:30:03 Memory Pressure: Moderate
-46:30:13 Memory Pressure: Moderate
-46:30:23 Memory Pressure: Moderate
-46:30:33 Memory Pressure: None
-46:30:48 Memory Pressure: Moderate
-46:30:58 Memory Pressure: Moderate
-46:31:03 Memory Pressure: None
-46:31:13 Memory Pressure: Moderate
-46:31:23 Memory Pressure: Moderate
-46:31:33 Memory Pressure: Moderate
-46:31:44 Memory Pressure: Moderate
-46:31:54 Memory Pressure: Moderate
-46:32:04 Memory Pressure: Moderate
-46:32:14 Memory Pressure: Moderate
-46:32:24 Memory Pressure: Moderate
-46:32:34 Memory Pressure: Moderate
-46:32:44 Memory Pressure: None
-46:33:44 Memory Pressure: Moderate
-46:33:49 Memory Pressure: None
-46:34:04 Memory Pressure: Moderate
-46:34:14 Memory Pressure: Moderate
-46:34:24 Memory Pressure: None
-46:34:49 Memory Pressure: Moderate
-46:34:54 Memory Pressure: None
-46:35:04 Memory Pressure: Moderate
-46:35:09 Memory Pressure: None
-46:35:44 Memory Pressure: Moderate
-46:35:54 Memory Pressure: None
-46:35:59 Memory Pressure: Moderate
-46:36:09 Memory Pressure: Moderate
-46:36:14 Memory Pressure: None
-46:36:39 Memory Pressure: Moderate
-46:36:44 Memory Pressure: None
-46:37:24 Memory Pressure: Moderate
-46:37:34 Memory Pressure: Moderate
-46:37:39 Memory Pressure: None
-46:37:49 Memory Pressure: Moderate
-46:37:54 Memory Pressure: None
-46:38:04 Memory Pressure: Moderate
-46:38:14 Memory Pressure: Moderate
-46:38:19 Memory Pressure: None
-46:38:23 Tab9 StartNav221 #typed
-46:38:23 Tab9 FinishNav221
-46:38:23 Tab9 PageLoad
-46:38:24 Memory Pressure: Moderate
-46:38:29 Memory Pressure: None
-46:38:49 Memory Pressure: Moderate
-46:38:59 Memory Pressure: Moderate
-46:39:09 Memory Pressure: Moderate
-46:39:19 Memory Pressure: Moderate
-46:39:29 Memory Pressure: Moderate
-46:39:39 Memory Pressure: Moderate
-46:39:49 Memory Pressure: Moderate
-46:39:59 Memory Pressure: None
-46:40:14 Memory Pressure: Moderate
-46:40:24 Memory Pressure: Moderate
-46:40:34 Memory Pressure: Moderate
-46:40:44 Memory Pressure: Moderate
-46:40:54 Memory Pressure: Moderate
-46:40:59 Memory Pressure: None
-46:41:45 Memory Pressure: Moderate
-46:41:55 Memory Pressure: Moderate
-46:42:05 Memory Pressure: Moderate
-46:42:15 Memory Pressure: Moderate
-46:42:25 Memory Pressure: Moderate
-46:42:30 Memory Pressure: None
-46:42:35 Memory Pressure: Moderate
-46:42:40 Memory Pressure: None
+171:32:42 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+171:32:42 Microsoft.Shutdown.OnWindowClosing
+171:32:42 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+171:32:42 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+171:32:42 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+171:32:42 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+171:32:42 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+171:32:42 Widget Closed: BrowserWidget
+171:32:42 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+171:32:42 Microsoft.Shutdown.OnWindowClosing
+171:32:42 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+171:32:42 Microsoft.Browser_Removed
+171:33:10 Memory Pressure: Moderate
+171:33:15 Memory Pressure: None
+171:33:25 Memory Pressure: Moderate
+171:33:35 Memory Pressure: Moderate
+171:33:45 Memory Pressure: None
+171:33:50 Memory Pressure: Moderate
+171:34:00 Memory Pressure: Moderate
+171:34:10 Memory Pressure: None
+171:35:39 Tab6 StartNav271 #typed
+171:35:39 Tab6 FinishNav271
+171:35:39 Tab6 PageLoad
+171:35:40 Memory Pressure: Moderate
+171:35:41 Microsoft.NewBrowser_Popup
+171:35:41 Microsoft.BrowserList.AddBrowser
+171:35:41 Browser11 Insert active Tab11 at 0
+171:35:41 Tab11 StartNav272 #auto_toplevel
+171:35:41 Tab11 StartNav273 #typed
+171:35:42 Tab11 FinishNav273 ERR_ABORTED
+171:35:42 Tab11 StartNav274 #typed
+171:35:42 Tab11 FinishNav272
+171:35:42 Tab11 PageLoad
+171:35:42 Tab11 FinishNav274
+171:35:42 Tab11 PageLoad
+171:35:44 Tab11 StartNav275 #typed
+171:35:44 Tab11 FinishNav275
+171:35:44 Tab11 PageLoad
+171:35:45 Memory Pressure: None
+171:35:48 Tab11 StartNav276 #typed
+171:35:48 Tab11 FinishNav276
+171:35:48 Tab11 PageLoad
+171:35:55 Memory Pressure: Moderate
+171:35:59 Tab8 StartNav277 #typed
+171:35:59 Tab8 FinishNav277
+171:35:59 Tab8 PageLoad
+171:36:00 Memory Pressure: None
+171:36:07 Tab8 StartNav278 #typed
+171:36:07 Tab8 FinishNav278
+171:36:07 Tab8 PageLoad
+171:36:09 Microsoft.NewBrowser_Popup
+171:36:09 Microsoft.BrowserList.AddBrowser
+171:36:09 Browser12 Insert active Tab12 at 0
+171:36:09 Tab12 StartNav279 #auto_toplevel
+171:36:09 Tab12 StartNav280 #typed
+171:36:09 Tab12 FinishNav279
+171:36:09 Tab12 PageLoad
+171:36:09 Tab8 StartNav281 #typed
+171:36:09 Tab12 FinishNav280
+171:36:09 Tab12 PageLoad
+171:36:09 Tab8 FinishNav281
+171:36:09 Tab8 PageLoad
+171:36:09 Tab12 StartNav282 #typed
+171:36:09 Tab12 FinishNav282
+171:36:09 Tab12 PageLoad

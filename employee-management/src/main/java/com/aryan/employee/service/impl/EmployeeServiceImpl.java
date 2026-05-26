@@ -10,6 +10,10 @@ import com.aryan.employee.dto.EmployeeResponseDTO;
 import com.aryan.employee.entity.Employee;
 import com.aryan.employee.repository.EmployeeRepository;
 import com.aryan.employee.service.EmployeeService;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Sort;
 
 @Service
 public class EmployeeServiceImpl implements EmployeeService {
@@ -39,7 +43,7 @@ public class EmployeeServiceImpl implements EmployeeService {
                 savedEmployee.getSalary()
         );
     }
-
+/*
     @Override
     public List<EmployeeResponseDTO> getAllEmployees() {
 
@@ -61,7 +65,7 @@ public class EmployeeServiceImpl implements EmployeeService {
         }
 
         return responseList;
-    }*/
+    }
         return employees.stream()
                 .map(employee -> new EmployeeResponseDTO(
                         employee.getId(),
@@ -73,7 +77,31 @@ public class EmployeeServiceImpl implements EmployeeService {
                 ))
                 .toList();
     }
+*/
+    @Override
+    public Page<EmployeeResponseDTO> getAllEmployees(
+            int page,
+            int size,
+            String sortBy,
+            String direction) {
 
+        Sort sort = direction.equalsIgnoreCase("desc")
+                ? Sort.by(sortBy).descending()
+                : Sort.by(sortBy).ascending();
+
+        Pageable pageable = PageRequest.of(page, size, sort);
+
+        Page<Employee> employeePage = employeeRepository.findAll(pageable);
+
+        return employeePage.map(employee -> new EmployeeResponseDTO(
+                employee.getId(),
+                employee.getFirstName(),
+                employee.getLastName(),
+                employee.getEmail(),
+                employee.getDepartment(),
+                employee.getSalary()
+        ));
+    }
     @Override
     public EmployeeResponseDTO getEmployeeById(Long id) {
 
